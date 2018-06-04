@@ -82,7 +82,6 @@ Des livres comptables obligatoires doivent être tenus pour chaque SARL. Il s’
 ## Greffier
 
 **
-
-Il faut lui présenter le TNS et puis le M0.
+Pour terminer il faut lui présenter le TNS et puis le M0.
 
 
